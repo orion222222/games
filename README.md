@@ -6,9 +6,10 @@ Nothing to install, no server needed.
 ## Download
 
 The build is 320,862,745 bytes (306 MB), over GitHub's 100 MB limit for files in a repository, so it ships as a
-release asset — see **Releases**.
+release asset — see [**Releases**](https://github.com/orion222222/games/releases/latest).
 
-    CasualtiesUnknown-Standalone (Lighting Issues).html
+    https://github.com/orion222222/games/releases/download/v1/CasualtiesUnknown-Standalone.html
+    size   320862745
     sha256 7febafcc34170a0b397d221425fa39c0637761564e1f1fb2572b14f43c6ead73
 
 ## Running it
